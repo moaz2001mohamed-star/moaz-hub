@@ -1,0 +1,56 @@
+html h1 {
+  color: green;
+  font-size: 40px;
+}
+
+p {
+  color: blue;
+  font-size: 20px;
+}
+ body {
+   background-color: #f8fafc;
+   text-align: center;
+}
+button:active {
+  background-color: #1e3a8a;
+  transform: scale(0.97);
+  }
+button {
+  background-color: #2563eb;
+  color: white;
+  font-size: 18px;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 8px;
+}img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 15px auto;
+}
+.thanks {
+  max-width: 650px;
+  margin: 25px auto;
+  padding: 20px 24px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  line-height: 1.9;
+  font-size: 18px;
+  color: #1e293b;
+  direction: rtl;
+  text-align: right;
+}
+button {
+  display: inline-block;
+  background-color: #2563eb;
+  color: #ffffff;
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 15px;
+  }
